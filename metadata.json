@@ -1,0 +1,6 @@
+{
+  "name": "PDF Reader & Manager",
+  "description": "A comprehensive PDF reader and utility manager with scan, merge, split, compress, watermark, protect, and search features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
